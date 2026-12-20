@@ -1,11 +1,11 @@
 # ItalyStrap Empress API
 
-[![Build Status](https://github.com/ItalyStrap/empress/actions/workflows/test.yml/badge.svg)](https://github.com/ItalyStrap/empress/actions)
 [![Latest Stable Version](https://img.shields.io/packagist/v/italystrap/empress.svg)](https://packagist.org/packages/italystrap/empress)
 [![Total Downloads](https://img.shields.io/packagist/dt/italystrap/empress.svg)](https://packagist.org/packages/italystrap/empress)
 [![Latest Unstable Version](https://img.shields.io/packagist/vpre/italystrap/empress.svg)](https://packagist.org/packages/italystrap/empress)
-[![License](https://img.shields.io/packagist/l/italystrap/empress.svg)](https://packagist.org/packages/italystrap/empress)
 ![PHP from Packagist](https://img.shields.io/packagist/php-v/italystrap/empress)
+[![License](https://img.shields.io/packagist/l/italystrap/empress.svg)](https://packagist.org/packages/italystrap/empress)
+[![Build Status](https://github.com/ItalyStrap/empress/actions/workflows/test.yml/badge.svg)](https://github.com/ItalyStrap/empress/actions)
 
 Config driven for [Auryn Injector](https://github.com/rdlowrey/auryn) the OOP way
 
@@ -18,9 +18,9 @@ In this library it is also included a bridge for the [Auryn\Injector](https://gi
 * [Installation](#installation)
 * [Basic Usage](#basic-usage)
 * [Advanced Usage](#advanced-usage)
+* [Notes](#notes)
 * [Contributing](#contributing)
 * [License](#license)
-* [Notes](#notes)
 * [Credits](#credits)
 
 ## Installation
@@ -370,6 +370,10 @@ $app->apply();
 
 ```
 
+## Notes
+
+*  Maintained under the [Semantic Versioning Guide](http://semver.org)
+
 ## Contributing
 
 All feedback / bug reports / pull requests are welcome.
@@ -379,10 +383,6 @@ All feedback / bug reports / pull requests are welcome.
 Copyright (c) 2019 Enea Overclokk, ItalyStrap
 
 This code is licensed under the [MIT](LICENSE).
-
-## Notes
-
-*  Maintained under the [Semantic Versioning Guide](http://semver.org)
 
 ## Credits
 

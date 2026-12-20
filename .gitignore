@@ -1,12 +1,16 @@
-/.vscode/
+# Composer
 /vendor/
+/composer.lock
 
+# Bone
+bone.*
+
+# Project
+/.vscode/
 /_others/
-
 *.local
 phpunit.xml
 .phpunit.cache
-*.lock
 c3.php
 rector.php
 bone.json
